@@ -81,7 +81,7 @@
 <script>
 {
   /* Paste Stripe Payment Links here when they're ready */
-  const PAY = { weekly: "", onetime: "", pack10: "" };
+  const PAY = { weekly: "https://buy.stripe.com/6oUcN40Kc2c02q1cxd2oE00", onetime: "https://buy.stripe.com/3cI8wOcsU9Es3u5eFl2oE01", pack10: "https://buy.stripe.com/5kQ00ifF69Es6Gh1Sz2oE02" };
   for (const a of document.querySelectorAll("[data-pay]")) {
     const u = PAY[a.dataset.pay];
     if (u) { a.href = u; a.target = "_blank"; a.rel = "noopener"; }
