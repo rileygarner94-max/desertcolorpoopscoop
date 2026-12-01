@@ -156,3 +156,13 @@ details p{color:var(--soft);margin:0 0 18px}
 .legal-text h2{font-size:24px;margin:34px 0 10px}
 .legal-text ul{padding-left:22px;margin:0 0 1em}.legal-text li{margin-bottom:8px}
 .legal-text a{color:var(--terra-d)}
+
+/* phone header: keep logo, name and menu button on one row */
+@media(max-width:520px){
+  .top .wrap{gap:8px;min-height:64px}
+  .brand{gap:9px;min-width:0}
+  .brand svg{width:40px;height:40px}
+  .brand strong{font-size:16px;white-space:nowrap}
+  .brand small{font-size:12px}
+  .yard-stick{top:64px;height:calc(100vh - 64px)}
+}
