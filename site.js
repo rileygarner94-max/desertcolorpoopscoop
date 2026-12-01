@@ -24,9 +24,18 @@
       <div><h4>Get in touch</h4><a href="${TEL}">Call or text ${PHONE}</a><a href="mailto:${EMAIL}" style="overflow-wrap:anywhere">${EMAIL}</a>
         <p style="margin-top:12px">Saturday 9 am – 5 pm<br>Mon, Wed, Fri 3 – 7 pm</p></div>
     </div>
-    <div class="legal">© 2026 Desert Color Poop Scoop · Serving all of Desert Color, St. George, UT</div>
+    <div class="legal">© 2026 Desert Color Poop Scoop · Serving all of Desert Color, St. George, UT · <a href="privacy.html" style="display:inline">Privacy</a> · <a href="terms.html" style="display:inline">Terms</a></div>
   </div></footer>`;
 
   const b = document.querySelector(".burger"), m = document.querySelector(".menu");
   if (b && m) b.addEventListener("click", () => { const o = m.classList.toggle("open"); b.setAttribute("aria-expanded", o); });
+
+  /* Analytics: privacy-friendly, no cookies. Paste your GoatCounter code (the part before .goatcounter.com) to turn it on. */
+  const GOATCOUNTER = "";
+  if (GOATCOUNTER && location.hostname.endsWith("desertcolorpoopscoop.com")) {
+    const s = document.createElement("script");
+    s.async = true; s.src = "https://gc.zgo.at/count.js";
+    s.dataset.goatcounter = `https://${GOATCOUNTER}.goatcounter.com/count`;
+    document.head.appendChild(s);
+  }
 }
