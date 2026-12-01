@@ -31,7 +31,7 @@
   if (b && m) b.addEventListener("click", () => { const o = m.classList.toggle("open"); b.setAttribute("aria-expanded", o); });
 
   /* Analytics: privacy-friendly, no cookies. Paste your GoatCounter code (the part before .goatcounter.com) to turn it on. */
-  const GOATCOUNTER = "";
+  const GOATCOUNTER = "desertcolorpoopscoop";
   if (GOATCOUNTER && location.hostname.endsWith("desertcolorpoopscoop.com")) {
     const s = document.createElement("script");
     s.async = true; s.src = "https://gc.zgo.at/count.js";
