@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Services & Pricing</title>
+<meta name="description" content="Weekly dog poop pickup for $15 a visit, a $50 one-time cleanup, or 10 visits for $120 in Desert Color, St. George.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="site-header"></div>
+
+<section class="phead"><div class="wrap">
+  <span class="eyebrow" style="color:#f4b46a">Services & pricing</span>
+  <h1>Pick what works for your yard</h1>
+  <p>No contracts and no hidden fees. You can pay online by card.</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <div class="grid">
+    <div class="card plan best"><span class="tag">Most popular</span>
+      <h3>Weekly service</h3>
+      <div class="price">$15<small> / visit</small></div>
+      <p style="color:var(--soft);margin:0">Your card is charged $15 every week.</p>
+      <ul><li>Same 2-hour window every week</li><li>I clean the whole backyard</li><li>I take the poop with me</li><li>Cancel anytime with a call or text</li></ul>
+      <a class="btn p" href="schedule.html" data-pay="weekly">Start weekly service</a>
+    </div>
+    <div class="card plan">
+      <h3>One-time full cleanup</h3>
+      <div class="price">$50<small> one time</small></div>
+      <p style="color:var(--soft);margin:0">For yards that haven't been cleaned in a while.</p>
+      <ul><li>I get the whole yard caught up</li><li>Great before a party or move-in</li><li>A good way to start before weekly service</li></ul>
+      <a class="btn o" href="schedule.html" data-pay="onetime">Book a cleanup</a>
+    </div>
+    <div class="card plan">
+      <h3>10-visit package</h3>
+      <div class="price">$120<small> for 10</small></div>
+      <p style="color:var(--soft);margin:0"><span class="was">$150</span> &nbsp;Save 20%, just $12 a visit.</p>
+      <ul><li>Pay once up front</li><li>10 weekly visits</li><li>Same great service</li></ul>
+      <a class="btn o" href="schedule.html" data-pay="pack10">Buy 10 visits</a>
+    </div>
+  </div>
+</div></section>
+
+<section class="band sand"><div class="wrap">
+  <span class="eyebrow">Before I come</span>
+  <h2>A few simple rules</h2>
+  <div class="rules" style="margin-top:24px">
+    <div><h3>Keep dogs inside</h3><p>Please keep your dogs indoors while I'm in the yard.</p></div>
+    <div><h3>Leave the gate unlocked</h3><p>If I can get into your backyard through a gate, you never need to be home.</p></div>
+    <div><h3>I take the poop with me</h3><p>Every pile gets bagged and hauled away. Nothing goes in your bins.</p></div>
+    <div><h3>Rescheduling</h3><p>If weather, sickness or a school event comes up, I'll reschedule within 24 hours.</p></div>
+  </div>
+</div></section>
+
+<section class="band cta"><div class="wrap">
+  <h2>Where I work</h2>
+  <p>I serve every neighborhood in Desert Color, St. George.</p>
+  <div class="row"><a class="btn p" href="schedule.html">Book a visit</a></div>
+</div></section>
+
+<div id="site-footer"></div>
+<script src="site.js"></script>
+<script>
+{
+  /* Paste Stripe Payment Links here when they're ready */
+  const PAY = { weekly: "", onetime: "", pack10: "" };
+  for (const a of document.querySelectorAll("[data-pay]")) {
+    const u = PAY[a.dataset.pay];
+    if (u) { a.href = u; a.target = "_blank"; a.rel = "noopener"; }
+  }
+}
+</script>
+</body>
+</html>
