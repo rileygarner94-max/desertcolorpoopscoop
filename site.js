@@ -1,7 +1,7 @@
 {
   /* Shared header and footer for every page */
   const PHONE = "435-236-3773", TEL = "tel:+14352363773", EMAIL = "warren@desertcolorpoopscoop.com";
-  const LOGO = `<svg viewBox="20 20 210 210" aria-hidden="true"><defs><clipPath id="lc"><circle cx="125" cy="125" r="100"/></clipPath><linearGradient id="ls" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6b26b"/><stop offset="1" stop-color="#f9dcae"/></linearGradient></defs><g clip-path="url(#lc)"><rect x="20" y="20" width="210" height="210" fill="url(#ls)"/><circle cx="125" cy="118" r="38" fill="#fbe7a1"/><path d="M20 150 L60 120 L80 132 L110 104 L150 140 L180 116 L230 150 V230 H20Z" fill="#c65d3b"/><path d="M20 175 L70 160 L130 172 L190 158 L230 168 V230 H20Z" fill="#9e3f27"/><rect x="20" y="196" width="210" height="40" fill="#7c8c6a"/></g><circle cx="125" cy="125" r="100" fill="none" stroke="#fff" stroke-width="10"/><g fill="#2e1f1a" transform="translate(125 205)"><ellipse rx="17" ry="13"/><circle cx="-18" cy="-18" r="6"/><circle cx="-6" cy="-25" r="6"/><circle cx="7" cy="-25" r="6"/><circle cx="19" cy="-18" r="6"/></g></svg>`;
+  const LOGO = `<svg viewBox="20 20 210 210" aria-hidden="true"><defs><clipPath id="lc"><circle cx="125" cy="125" r="100"/></clipPath><linearGradient id="ls" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6b26b"/><stop offset="1" stop-color="#f9dcae"/></linearGradient></defs><g clip-path="url(#lc)"><rect x="20" y="20" width="210" height="210" fill="url(#ls)"/><circle cx="125" cy="118" r="38" fill="#fbe7a1"/><path d="M20 150 L60 120 L80 132 L110 104 L150 140 L180 116 L230 150 V230 H20Z" fill="#c65d3b"/><path d="M20 175 L70 160 L130 172 L190 158 L230 168 V230 H20Z" fill="#9e3f27"/><rect x="20" y="196" width="210" height="40" fill="#7c8c6a"/></g><circle cx="125" cy="125" r="100" fill="none" stroke="#fff" stroke-width="10"/><g fill="#2e1f1a" transform="translate(125 194) scale(1.5)"><ellipse rx="17" ry="13"/><circle cx="-18" cy="-18" r="6"/><circle cx="-6" cy="-25" r="6"/><circle cx="7" cy="-25" r="6"/><circle cx="19" cy="-18" r="6"/></g></svg>`;
   const pages = [["index.html","Home"],["services.html","Services & Pricing"],["schedule.html","Book a Visit"],["about.html","About Me"],["faq.html","FAQ"],["contact.html","Contact"]];
   const here = (location.pathname.split("/").pop() || "index.html");
 
@@ -24,7 +24,7 @@
       <div><h4>Get in touch</h4><a href="${TEL}">Call or text ${PHONE}</a><a href="mailto:${EMAIL}" style="overflow-wrap:anywhere">${EMAIL}</a>
         <p style="margin-top:12px">Saturday 9 am – 5 pm<br>Mon, Wed, Fri 3 – 7 pm</p></div>
     </div>
-    <div class="legal">© 2026 Desert Color Poop Scoop · Serving all of Desert Color, St. George, UT · <a href="privacy.html" style="display:inline">Privacy</a> · <a href="terms.html" style="display:inline">Terms</a></div>
+    <div class="legal">© 2026 Desert Color Poop Scoop · Serving the Desert Color neighborhood, St. George, UT · <a href="privacy.html" style="display:inline">Privacy</a> · <a href="terms.html" style="display:inline">Terms</a></div>
   </div></footer>`;
 
   const b = document.querySelector(".burger"), m = document.querySelector(".menu");
